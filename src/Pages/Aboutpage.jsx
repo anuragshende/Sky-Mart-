@@ -1,8 +1,14 @@
 import React from 'react'
+import Navbar from '../Components/Navbar'
 
 const Aboutpage = () => {
   return (
-    <div>Aboutpage</div>
+    <div>
+       
+       <Navbar></Navbar>
+      Aboutpage
+      
+      </div>
   )
 }
 

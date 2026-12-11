@@ -3,9 +3,9 @@ import { Outlet } from 'react-router-dom'
 
 const Mainlayout = () => {
   return (
-    <div>
+    <div className='bg-black min-h-screen text-white p-3'>
           <Outlet></Outlet>
-        Mainlayout</div>
+      </div>
   )
 }
 
