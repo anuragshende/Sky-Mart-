@@ -1,6 +1,6 @@
 import React from 'react'
 import Navbar from '../Components/Navbar'
-import { Box , Activity,Star,MoveRight} from 'lucide-react'
+import { Box , Activity,Star,MoveRight,ShoppingCart,Zap,ShieldCheck,Tag} from 'lucide-react'
 const Homepage = () => {
   return (
     <div>
@@ -153,6 +153,362 @@ const Homepage = () => {
                                   </div>
         
                            </div>
+                   </div>
+
+
+                   <div className='p-8 grid grid-cols-2 gap-10'>
+
+                         <div className="left">
+                             <div className='bg-white text-black  '>
+                                  <div className='flex justify-between px-3 mb-8'>
+                                       <h1 className='mt-8 text-[#C8F400]'>Top Rated</h1>
+                                       <p className='mt-8 flex gap-2 cursor-pointer text-[#C8F400]'>see all <MoveRight></MoveRight> </p>
+                                  </div>
+
+                                  <div>
+                                       <div className="first p-4 ">
+                                             <div className='border border-black p-4 flex justify-between items-center'>
+
+                                              <div className='flex  gap-5 items-center'>
+                                                           <div>
+                                                     <img width={50} src="https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400" alt="" />
+                                              </div>
+                                              <div>
+                                                 <p>$599.99</p>
+                                              </div>
+                                              </div>
+
+                                              <div>
+                                                  <ShoppingCart />
+                                              </div>
+                                           
+                                              
+                                             </div>
+                                       </div>
+                                  </div>
+
+                                    <div>
+                                       <div className="first p-4 ">
+                                             <div className='border border-black p-4 flex justify-between items-center'>
+
+                                              <div className='flex  gap-5 items-center'>
+                                                           <div>
+                                                     <img width={50} src="https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400" alt="" />
+                                              </div>
+                                              <div>
+                                                 <p className='text-[#C8F400]'>$599.99</p>
+                                              </div>
+                                              </div>
+
+                                              <div className='text[#C8F400]' >
+                                                  < ShoppingCart />
+                                              </div>
+                                           
+                                              
+                                             </div>
+                                       </div>
+                                  </div>
+
+
+                                    <div>
+                                       <div className="first p-4 ">
+                                             <div className='border border-black p-4 flex justify-between items-center'>
+
+                                              <div className='flex  gap-5 items-center'>
+                                                           <div>
+                                                     <img width={50} src="https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400" alt="" />
+                                              </div>
+                                              <div>
+                                                 <p>$599.99</p>
+                                              </div>
+                                              </div>
+
+                                              <div>
+                                                  <ShoppingCart />
+                                              </div>
+                                           
+                                              
+                                             </div>
+                                       </div>
+                                  </div>
+
+
+                                    <div>
+                                       <div className="first p-4 ">
+                                             <div className='border border-black p-4 flex justify-between items-center'>
+
+                                              <div className='flex  gap-5 items-center'>
+                                                           <div>
+                                                     <img width={50} src="https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400" alt="" />
+                                              </div>
+                                              <div>
+                                                 <p>$599.99</p>
+                                              </div>
+                                              </div>
+
+                                              <div>
+                                                  <ShoppingCart />
+                                              </div>
+                                           
+                                              
+                                             </div>
+                                       </div>
+                                  </div>
+
+
+                                    <div>
+                                       <div className="first p-4 ">
+                                             <div className='border border-black p-4 flex justify-between items-center'>
+
+                                              <div className='flex  gap-5 items-center'>
+                                                           <div>
+                                                     <img width={50} src="https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400" alt="" />
+                                              </div>
+                                              <div>
+                                                 <p>$599.99</p>
+                                              </div>
+                                              </div>
+
+                                              <div>
+                                                  <ShoppingCart />
+                                              </div>
+                                           
+                                              
+                                             </div>
+                                       </div>
+                                  </div>
+
+
+                                    <div>
+                                       <div className="first p-4 ">
+                                             <div className='border border-black p-4 flex justify-between items-center'>
+
+                                              <div className='flex  gap-5 items-center'>
+                                                           <div>
+                                                     <img width={50} src="https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400" alt="" />
+                                              </div>
+                                              <div>
+                                                 <p>$599.99</p>
+                                              </div>
+                                              </div>
+
+                                              <div>
+                                                  <ShoppingCart />
+                                              </div>
+                                           
+                                              
+                                             </div>
+                                       </div>
+                                  </div>
+
+                               </div>
+                         </div>
+
+                         <div className="right">
+                                
+                               
+ <div className='bg-white text-black  '>
+                                  <div className='flex justify-between px-3 mb-8'>
+                                       <h1 className='mt-8'>New Arrivals</h1>
+                                       <p className='mt-8 flex gap-2 cursor-pointer'>See all <MoveRight></MoveRight> </p>
+                                  </div>
+
+                                  <div>
+                                       <div className="first p-4 ">
+                                             <div className='border border-black p-4 flex justify-between items-center'>
+
+                                              <div className='flex  gap-5 items-center'>
+                                                           <div>
+                                                     <img width={50} src="https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400" alt="" />
+                                              </div>
+                                              <div>
+                                                 <p>$599.99</p>
+                                              </div>
+                                              </div>
+
+                                              <div>
+                                                  <ShoppingCart />
+                                              </div>
+                                           
+                                              
+                                             </div>
+                                       </div>
+                                  </div>
+
+                                    <div>
+                                       <div className="first p-4 ">
+                                             <div className='border border-black p-4 flex justify-between items-center'>
+
+                                              <div className='flex  gap-5 items-center'>
+                                                           <div>
+                                                     <img width={50} src="https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400" alt="" />
+                                              </div>
+                                              <div>
+                                                 <p>$599.99</p>
+                                              </div>
+                                              </div>
+
+                                              <div>
+                                                  <ShoppingCart />
+                                              </div>
+                                           
+                                              
+                                             </div>
+                                       </div>
+                                  </div>
+
+
+                                    <div>
+                                       <div className="first p-4 ">
+                                             <div className='border border-black p-4 flex justify-between items-center'>
+
+                                              <div className='flex  gap-5 items-center'>
+                                                           <div>
+                                                     <img width={50} src="https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400" alt="" />
+                                              </div>
+                                              <div>
+                                                 <p>$599.99</p>
+                                              </div>
+                                              </div>
+
+                                              <div>
+                                                  <ShoppingCart />
+                                              </div>
+                                           
+                                              
+                                             </div>
+                                       </div>
+                                  </div>
+
+
+                                    <div>
+                                       <div className="first p-4 ">
+                                             <div className='border border-black p-4 flex justify-between items-center'>
+
+                                              <div className='flex  gap-5 items-center'>
+                                                           <div>
+                                                     <img width={50} src="https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400" alt="" />
+                                              </div>
+                                              <div>
+                                                 <p>$599.99</p>
+                                              </div>
+                                              </div>
+
+                                              <div>
+                                                  <ShoppingCart />
+                                              </div>
+                                           
+                                              
+                                             </div>
+                                       </div>
+                                  </div>
+
+
+                                    <div>
+                                       <div className="first p-4 ">
+                                             <div className='border border-black p-4 flex justify-between items-center'>
+
+                                              <div className='flex  gap-5 items-center'>
+                                                           <div>
+                                                     <img width={50} src="https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400" alt="" />
+                                              </div>
+                                              <div>
+                                                 <p>$599.99</p>
+                                              </div>
+                                              </div>
+
+                                              <div>
+                                                  <ShoppingCart />
+                                              </div>
+                                           
+                                              
+                                             </div>
+                                       </div>
+                                  </div>
+
+
+                                    <div>
+                                       <div className="first p-4 ">
+                                             <div className='border border-black p-4 flex justify-between items-center'>
+
+                                              <div className='flex  gap-5 items-center'>
+                                                           <div>
+                                                     <img width={50} src="https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400" alt="" />
+                                              </div>
+                                              <div>
+                                                 <p>$599.99</p>
+                                              </div>
+                                              </div>
+
+                                              <div>
+                                                  <ShoppingCart />
+                                              </div>
+                                           
+                                              
+                                             </div>
+                                       </div>
+                                  </div>
+
+                               </div>
+                               
+                              
+                         </div>
+                   </div>
+
+
+                   <div className='mb-20'>
+                           <div>
+                                  <div className="first-box  flex justify-between p-5">
+
+                                    <div className='flex gap-6 items-center border px-16 rounded-xl py-7 border-white'>
+                                               <div>
+                                                 <Zap></Zap>
+                                              </div>
+
+                                              <div>
+                                                  <h4>Fast Delivery</h4>
+                                                  <p>Same-day on select items</p>
+                                              </div>
+                                    </div>
+
+                                       <div className='flex items-center gap-7 border px-16 rounded-xl py-7 border-white'>
+                                               <div>
+                                                    <ShieldCheck />
+
+                                              </div>
+
+                                              <div>
+                                                  <h4>Secure Payments</h4>
+                                                  <p>100% encrypted checkout</p>
+                                              </div>
+                                    </div>
+
+
+
+                                       <div className='flex gap-6 items-center border px-16 rounded-xl py-7 border-white'>
+                                               <div>
+                                                   <Tag />
+                                              </div>
+
+                                              <div>
+                                                  <h4>Best Prices</h4>
+                                                  <p>Price-match guarantee</p>
+                                              </div>
+                                    </div>
+                                              
+                                      
+                                  </div>
+                           </div>
+                   </div>
+
+                   <hr />
+
+
+                   <div>
+                        <div className='flex flex-col justify-center items-center mt-9 mb-4' >
+                               <h1 className='text-[#C8F405] text-xl mb-3'>SkyMart</h1>
+                               <p className='text-sm text-gray-500'>© 2026 SkyMart • Built with React + Redux + TanStack Query</p>
+                        </div>
                    </div>
     </div>
 
