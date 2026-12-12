@@ -1,0 +1,163 @@
+import React from 'react'
+import Navbar from '../Components/Navbar'
+import { Box , Activity,Star,MoveRight} from 'lucide-react'
+const Homepage = () => {
+  return (
+    <div>
+                 <div>
+                  <Navbar></Navbar>
+                 </div>
+
+                 <div className=' mt-10 border border-white h-80  rounded-xl mb-24 '>
+
+                  <div className='flex  justify-between p-7'>
+                          <div>
+                          <div className='mt-3 mb-2'>
+                             <h1 className='font-sans font-normal text-xl text-[#E2FF66] '>Good morning 👋</h1>
+                          </div>
+
+                            <div className='mt-3 mb-5'>
+                               <h1 className='text-4xl font-sans font-bold'>   Welcome back, <br />  <span className='text-[#E2FF66] font-sans ' >Anurag!</span></h1>
+                            </div>
+
+                            <div className='mb-6'>
+                              <p className='font-sans font-normal text-gray-400'>Discover today's picks — hand-curated products across <br /> electronics, fashion, and more.</p>
+                            </div>
+
+                            <div  className='mb-5'> 
+                                   
+                                   <div className='flex gap-10 '>
+                                    <button className='bg-[#bde607] text-sm text-black px-8  font-bold rounded-xl py-3'>Shop Now</button>
+                                    <button className='border border-white border-1 px-8 font-sans font-normal rounded-xl'>View All Products</button>
+                                   </div>
+                            </div>
+                     </div>
+
+                     <div className='flex flex-col mt-4 gap-4'>
+                                 <div className='bg-[#23280F] h-24  w-52 rounded-xl text-center flex flex-col justify-center mb-4'>
+                                      <h1 className='text-[#bde607] font-bold text-2xl '>20+</h1>
+                                      <p className='text-xs'>Products Available</p>
+                                 </div>
+
+                                 <div className='border border-white  h-24 text-center flex flex-col justify-center rounded-xl'>
+                                    <h1 className='text-2xl'>Free</h1>
+                                    <p>Delivery on ₹999+</p>
+                                 </div>
+                     </div>
+
+                  </div>
+                 
+                    
+                 </div>
+
+
+                   <div >
+
+                         <div className='flex gap-8    '>
+
+                          <div className='flex items-center gap-8 border border-white px-14 py-6 rounded-2xl'>
+                                     <div className=' bg-[#23280F] p-4 rounded-xl'>
+                                   <Box />
+                                </div>
+
+                                <div>
+                                  <h1 className='text-center font-bold'>0</h1>
+                                  <h4 className='text-gray-500'>Cart item</h4>
+                                  <p className='text-sm text-gray-600'>In your bag</p>
+                                </div>
+                          </div>
+
+                            <div className='flex items-center gap-8 border border-white px-14 py-6 rounded-2xl'>
+                                     <div className=' bg-[#665fc0] p-4 rounded-xl'>
+                                   <Activity />
+                                </div>
+
+                                <div>
+                                  <h1 className='font-bold'>$0.00</h1>
+                                  <h4 className='text-gray-500'>Cart Value</h4>
+                                  <p className='text-sm text-gray-600'>Ready to checkout</p>
+                                </div>
+                          </div>
+                       
+                            <div className='flex items-center gap-8 border border-white px-14 py-6 rounded-2xl'>
+                                     <div className=' bg-[#dbbc82] p-4 rounded-xl'>
+                                     <Star />
+                                </div>
+
+                                <div>
+                                  <h1 className=' font-bold'>5</h1>
+                                  <h4 className='text-gray-500'>Top Products</h4>
+                                  <p className='text-sm text-gray-600'>Highly rated</p>
+                                </div>
+                          </div>
+
+                            
+                            <div className='flex items-center gap-8 border border-white px-14 py-6 rounded-2xl'>
+                                     <div className=' bg-[#665fc0] p-4 rounded-xl'>
+                                   <Activity />
+                                </div>
+
+                                <div>
+                                  <h1 className=' font-bold'>6</h1>
+                                  <h4 className='text-gray-500'>Categories</h4>
+                                  <p className='text-sm text-gray-600'>To explore</p>
+                                </div>
+                          </div>
+                
+                         </div>
+                   </div>
+
+
+                   <div className='section-3 mt-10 '>
+                           
+                           <div className='p-4 flex justify-between items-center' >
+                            <h1 className='text-2xl'>Shop by Category</h1>
+                            <p className='flex text-xm cursor-pointer items-center gap-2'>view all  <span><MoveRight /></span> </p>
+                           </div>
+
+                           <div className='grid grid-cols-4 gap-6 p-4'>
+                                  <div className="mt-6  bg-white text-black p-7 text-center rounded-2xl cursor-pointer hover:translate-y-2 hover:bg-slate-100">
+                                           <span>💻</span>
+                                             <h4>Electronics</h4>
+                                             <p>17 items</p>
+                                  </div>
+
+                                  <div className="mt-6  bg-white text-black p-7 text-center rounded-2xl cursor-pointer hover:translate-y-2  hover:bg-slate-100">
+                                     <span className='text-2xl'>📦</span>
+                                     <h4>Clothing</h4>
+                                     <p>2 items</p>
+                                  </div>
+
+                                  <div  className="mt-6  bg-white text-black p-7 text-center rounded-2xl cursor-pointer hover:translate-y-2  hover:bg-slate-100">
+                                    <span className='text-2xl'>📦</span>
+                                    <h4>Furniture</h4>
+                                    <p>3 items</p>
+                                  </div>
+
+                                  <div className="mt-6  bg-white text-black p-7 text-center rounded-2xl cursor-pointer hover:translate-y-2  hover:bg-slate-100">
+                                    <span>📦</span>
+                                    <h4>Home</h4>
+                                    <p>14 items</p>
+                                  </div>
+
+                                  <div className="mt-6  bg-white text-black p-7 text-center rounded-2xl cursor-pointer hover:translate-y-2  hover:bg-slate-100">
+                                    <span>📦</span>
+                                    <h4>Sports</h4>
+                                    <p>8 items</p>
+                                  </div>
+
+                                  <div className="mt-6 bg-white text-black p-7 text-center rounded-2xl cursor-pointer hover:translate-y-2  hover:bg-slate-100" >
+                                    <span>📦</span>
+                                    <h4>Accessories</h4>
+                                    <p>6 items</p>
+                                  </div>
+        
+                           </div>
+                   </div>
+    </div>
+
+  
+  )
+}
+
+export default Homepage
