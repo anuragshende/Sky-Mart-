@@ -76,11 +76,13 @@ const Registerpage = () => {
                     pattern: {
                       value: /^[^\s@]+@[^\s@]+\.[^\s@]+$/,
                       message: "Enter a valid email address"
+                       
                     }
                   })}
                   type="email"
                   className='w-full text-black bg-gray-600 border border-gray-500 rounded-2xl p-2 outline-none'
                   placeholder='Email'
+                  autoComplete="new-password"
                 />
 
                 {errors.email && (

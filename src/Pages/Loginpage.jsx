@@ -155,6 +155,7 @@ const Loginpage = () => {
                   type="email"
                   className='w-80 text-black p-3 rounded-2xl outline-none'
                   placeholder='Enter the Email'
+                    autoComplete="current-password"
                 />
 
                 {errors.email && (
