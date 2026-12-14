@@ -1,21 +1,67 @@
 
-import React, { useEffect, useState } from 'react';
+import React, { useContext, useEffect, useState } from 'react';
 import axios from 'axios';
+import { Mystore } from '../Context/Authstore';
 
 const Products = () => {
 
   const [products, setproducts] = useState([]);
+    let { search,setsearch,category,setCategory,sortBy, setSortBy} = useContext(Mystore)
+
+      
+
+ const filterProducts = products.filter((product) => {
+
+  const matchSearch = (product.title || "")
+    .toLowerCase()
+    .includes((search || "").toLowerCase());
+
+  const matchCategory =
+    category === "all" || product.category === category;
+
+  return matchSearch && matchCategory;
+
+
+
+});
+
+
+
+const sortedProducts = [...filterProducts].sort((a, b) => {
+
+  if (sortBy === "low-high") {
+    return a.price - b.price;
+  }
+
+  if (sortBy === "high-low") {
+    return b.price - a.price;
+  }
+
+  if (sortBy === "top-rated") {
+    return b.rating - a.rating;
+  }
+
+  if (sortBy === "lowest-rated") {
+    return a.rating - b.rating;
+  }
+
+  return 0;
+});
+
+
+console.log("Products:", products.length);
+console.log("Search:", search);
+console.log("Category:", category);
+console.log("Filtered Products:", filterProducts.length);
+
 
   const getProducts = async () => {
     try {
-
       const response = await axios.get(
         "https://dummyjson.com/products"
       );
 
       setproducts(response.data.products);
-
-      console.log("API Response:", response.data);
 
     } catch (error) {
       console.log("API Error:", error);
@@ -27,37 +73,81 @@ const Products = () => {
   }, []);
 
   return (
-    <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+    <div className=" min-h-screen p-6">
 
-      {products.map((val) => (
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
 
-        <div key={val.id} className="bg-white rounded-xl shadow-md p-4">
+        {sortedProducts.map((val) => (
 
-          <img
-            src={val.thumbnail}
-            alt={val.title}
-            className="w-full h-48 object-contain"
-          />
+          <div
+            key={val.id}
+            className="bg-[#111111] rounded-2xl overflow-hidden border border-gray-700 shadow-lg hover:shadow-xl transition duration-300"
+          >
 
-          <h2 className="text-lg font-bold mt-3">
-            {val.title}
-          </h2>
+            {/* Image Section */}
+            <div className="bg-black p-5 relative">
 
-          <p className="text-gray-500">
-            {val.category}
-          </p>
+              <span className="absolute top-3 left-3 bg-gray-600 text-white text-xs px-3 py-1 rounded-full capitalize">
+                {val.category}
+              </span>
 
-          <h3 className="text-xl font-bold mt-3">
-            ${val.price}
-          </h3>
+              <div className="h-44 overflow-hidden flex items-center justify-center">
 
-          <button className="bg-black text-white w-full py-2 rounded-lg mt-4 hover:bg-lime-500 hover:text-black">
-            Add to Cart
-          </button>
+                <img
+                  src={val.thumbnail}
+                  alt={val.title}
+                  className="w-full h-full object-contain transition-transform duration-500 ease-in-out hover:scale-110"
+                />
 
-        </div>
+              </div>
+            </div>
 
-      ))}
+            {/* Details Section */}
+            <div className="p-4 text-white">
+
+              <p className="text-gray-500 text-sm mb-2 capitalize">
+                {val.category}
+              </p>
+
+              <h2 className="text-base font-bold min-h-12 line-clamp-2">
+                {val.title}
+              </h2>
+
+              {/* Rating */}
+              <div className="flex items-center gap-2 mt-2">
+
+                <span className="text-yellow-400 text-sm">
+                  ★★★★★
+                </span>
+
+                <span className="text-gray-500 text-xs">
+                  ({val.rating})
+                </span>
+
+              </div>
+
+              <div className="border-t border-gray-600 my-4"></div>
+
+              {/* Price and Cart */}
+              <div className="flex justify-between items-center">
+
+                <h3 className="text-xl font-bold text-lime-400">
+                  ${val.price}
+                </h3>
+
+                <button className="bg-lime-400 text-black font-semibold px-4 py-2 rounded-full hover:bg-lime-500 hover:scale-105 transition duration-300">
+                  🛒 Add
+                </button>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        ))}
+
+      </div>
 
     </div>
   );

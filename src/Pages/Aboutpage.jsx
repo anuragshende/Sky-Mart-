@@ -1,6 +1,6 @@
 import React from 'react'
 import Navbar from '../Components/Navbar'
-import { Zap,Box,Users,Star,BusFront,ShieldCheck } from 'lucide-react'
+import { Zap,Box,Users,Star,BusFront,ShieldCheck ,MoveRight} from 'lucide-react'
 
 const Aboutpage = () => {
   return (
@@ -118,9 +118,9 @@ const Aboutpage = () => {
                            </div>
                       </div>
 
-                      <div className='mb-11'>
+                      <div className='mb-24'>
 
-                                       <div  >
+                                       <div>
                                                      <div className='text-center mb-10'>
                                                        <h1 className='text-2xl'>What We Stand For</h1>
                                                      </div>
@@ -183,6 +183,96 @@ const Aboutpage = () => {
                                                    
                                        </div> 
                       </div>
+
+                      <section className='mb-20'> 
+                             <div>
+                                         <div>
+                                              <h1 className='text-center mb-10 text-3xl'>Meet the Team</h1>
+                                         </div>
+
+                                         <div className='flex justify-evenly'>
+
+                                           <div className='border border-white w-60 text-center p-5 rounded-2xl'>
+                                              <div className='flex justify-center '> 
+                                                <h1 className='bg-[#C8F400] text-2xl mb-3 py-4 rounded-2xl w-16'>A</h1>
+                                              </div>
+                                              <div>
+                                                <h4>Aryan Shah</h4>
+                                                <p className='text-gray-600'>Founder & CEO</p>
+                                              </div>
+                                         </div>
+                                         
+                                            <div className='border border-white w-60 text-center p-5 rounded-2xl'>
+                                              <div className='flex justify-center '> 
+                                                <h1 className='bg-[#A855F7] text-2xl mb-3 py-4 rounded-2xl w-16'>R</h1>
+                                              </div>
+                                              <div>
+                                                <h4>Rohan Verma</h4>
+                                                <p className='text-gray-600'>Lead Engineer</p>
+                                              </div>
+                                         </div>
+
+
+
+   <div className='border border-white w-60 text-center p-5 rounded-2xl'>
+                                              <div className='flex justify-center '> 
+                                                <h1 className='bg-[#3B82F6] text-2xl mb-3 py-4 rounded-2xl w-16'>p</h1>
+                                              </div>
+                                              <div>
+                                                <h4>Priya Mehta</h4>
+                                                <p className='text-gray-600'>Head of Product</p>
+                                              </div>
+                                         </div>
+
+
+
+
+   <div className='border border-white w-60 text-center p-5 rounded-2xl'>
+                                              <div className='flex justify-center '> 
+                                                <h1 className='bg-[#F43F5E] text-2xl mb-3 py-4 rounded-2xl w-16'>S</h1>
+                                              </div>
+                                              <div>
+                                                <h4>Sneha Kapoor</h4>
+                                                <p className='text-gray-600'>Design Director</p>
+                                              </div>
+                                         </div>
+
+
+
+
+
+                                         
+
+                                         </div>
+
+                                       
+                             </div>
+                      </section>
+
+                      <section>
+                           <div>
+                                <div>
+                                          <div className='flex  justify-center   '>
+
+                                            <div className=' w-[70rem] border border-gray-400 py-11 rounded-2xl '>
+                                                        <div className='text-center mb-3'>
+                                                  <h1 className='text-3xl font-serif'>Ready to shop?</h1>
+                                                 </div>
+
+                                                 <div className='text-center mb-9'>
+                                                    <p className='text-gray-600'>Explore thousands of products at unbeatable prices.</p>
+                                                 </div>
+
+                                                 <div className='flex gap-5 justify-center' >
+                                                         <button className='bg-[#C8F400] text-black font-serif text-xl px-5 py-3 rounded-2xl'>Browser Products</button>
+                                                        
+                                                 </div>
+                                            </div>
+                                             
+                                          </div>
+                                </div>
+                           </div>
+                      </section>
 
 
 
