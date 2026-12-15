@@ -6,7 +6,7 @@ import { Mystore } from '../Context/Authstore'
 
 const Shoppage = () => {
 
-          let { search, setsearch,category, setCategory,sortBy,setSortBy} = useContext(Mystore)
+          let { search, setsearch,category, setCategory,sortBy,setSortBy,addToCart} = useContext(Mystore)
             
           const showReset = category !== "all" || sortBy !== "featured";
 

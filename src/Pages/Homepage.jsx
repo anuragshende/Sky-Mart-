@@ -1,7 +1,20 @@
-import React from 'react'
+import React, { useContext } from 'react'
 import Navbar from '../Components/Navbar'
 import { Box , Activity,Star,MoveRight,ShoppingCart,Zap,ShieldCheck,Tag} from 'lucide-react'
+import { Mystore } from '../Context/Authstore'
+import { useNavigate } from 'react-router-dom'
+
+
 const Homepage = () => {
+               
+   let {registerpage,} = useContext(Mystore)
+
+    let user = JSON.parse(localStorage.getItem("Register User"));
+
+   let lastUser = user[user.length - 1];
+
+    let naviagte =   useNavigate();
+  
   return (
     <div>
                  <div>
@@ -17,7 +30,7 @@ const Homepage = () => {
                           </div>
 
                             <div className='mt-3 mb-5'>
-                               <h1 className='text-4xl font-sans font-bold'>   Welcome back, <br />  <span className='text-[#E2FF66] font-sans ' >Anurag!</span></h1>
+                               <h1 className='text-4xl font-sans font-bold'>   Welcome back, <br />  <span className='text-[#E2FF66] font-sans ' >{lastUser?.name} </span></h1>
                             </div>
 
                             <div className='mb-6'>
@@ -27,8 +40,8 @@ const Homepage = () => {
                             <div  className='mb-5'> 
                                    
                                    <div className='flex gap-10 '>
-                                    <button className='bg-[#bde607] text-sm text-black px-8  font-bold rounded-xl py-3'>Shop Now</button>
-                                    <button className='border border-white border-1 px-8 font-sans font-normal rounded-xl'>View All Products</button>
+                                    <button onClick={()=>naviagte("/main/shop")}  className='bg-[#bde607] text-sm text-black px-8  font-bold rounded-xl py-3'>Shop Now</button>
+                                    <button  onClick={()=>naviagte("/main/shop")} className='border border-white border-1 px-8 font-sans font-normal rounded-xl'>View All Products</button>
                                    </div>
                             </div>
                      </div>

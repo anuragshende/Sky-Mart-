@@ -7,6 +7,7 @@ import Mainlayout from './layout/Mainlayout';
 import Homepage from '../Pages/Homepage';
 import Aboutpage from '../Pages/Aboutpage';
 import Shoppage from '../Pages/Shoppage';
+import CartPage from '../Pages/CartPage';
 const Approutes = () => {
 
 
@@ -43,6 +44,10 @@ const Approutes = () => {
           {
             path:"shop",
             element:<Shoppage></Shoppage>
+          },
+          {
+             path:"cart",
+             element:<CartPage></CartPage>
           }
         ]
       }
