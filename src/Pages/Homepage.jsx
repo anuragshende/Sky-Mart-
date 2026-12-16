@@ -5,15 +5,18 @@ import { Mystore } from '../Context/Authstore'
 import { useNavigate } from 'react-router-dom'
 
 
+
 const Homepage = () => {
                
-   let {registerpage,} = useContext(Mystore)
+   let {registerpage, products,setproducts} = useContext(Mystore)
 
     let user = JSON.parse(localStorage.getItem("Register User"));
 
    let lastUser = user[user.length - 1];
 
     let naviagte =   useNavigate();
+
+  
   
   return (
     <div>
@@ -21,7 +24,7 @@ const Homepage = () => {
                   <Navbar></Navbar>
                  </div>
 
-                 <div className=' mt-10 border border-white h-80  rounded-xl mb-24 '>
+                 <div className=' mt-10 border border-white h-80  rounded-3xl mb-24  '>
 
                   <div className='flex  justify-between p-7'>
                           <div>
@@ -172,37 +175,15 @@ const Homepage = () => {
                    <div className='p-8 grid grid-cols-2 gap-10'>
 
                          <div className="left">
-                             <div className='bg-white text-black  '>
+                             <div className='bg-white text-black  rounded-2xl '>
                                   <div className='flex justify-between px-3 mb-8'>
-                                       <h1 className='mt-8 text-[#C8F400]'>Top Rated</h1>
-                                       <p className='mt-8 flex gap-2 cursor-pointer text-[#C8F400]'>see all <MoveRight></MoveRight> </p>
+                                       <h1 className='mt-8 text-black text-[20px] flex items-center gap-4 font-bold font-serif '><Star /> Top Rated</h1>
+                                       <p className='mt-8 flex gap-2 cursor-pointer text-[#C8F400] font-bold text-xl' onClick={()=>naviagte("/main/shop")} >see all <MoveRight></MoveRight> </p>
                                   </div>
 
                                   <div>
                                        <div className="first p-4 ">
-                                             <div className='border border-black p-4 flex justify-between items-center'>
-
-                                              <div className='flex  gap-5 items-center'>
-                                                           <div>
-                                                     <img width={50} src="https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400" alt="" />
-                                              </div>
-                                              <div>
-                                                 <p>$599.99</p>
-                                              </div>
-                                              </div>
-
-                                              <div>
-                                                  <ShoppingCart />
-                                              </div>
-                                           
-                                              
-                                             </div>
-                                       </div>
-                                  </div>
-
-                                    <div>
-                                       <div className="first p-4 ">
-                                             <div className='border border-black p-4 flex justify-between items-center'>
+                                             <div className='border border-black p-4 flex justify-between items-center rounded-2xl'>
 
                                               <div className='flex  gap-5 items-center'>
                                                            <div>
@@ -213,8 +194,8 @@ const Homepage = () => {
                                               </div>
                                               </div>
 
-                                              <div className='text[#C8F400]' >
-                                                  < ShoppingCart />
+  <div className='hover:bg-[#C8F400] p-2 rounded-2xl cursor-pointer' onClick={()=>naviagte("/main/shop")}>
+                                                  <ShoppingCart />
                                               </div>
                                            
                                               
@@ -222,21 +203,20 @@ const Homepage = () => {
                                        </div>
                                   </div>
 
-
                                     <div>
                                        <div className="first p-4 ">
-                                             <div className='border border-black p-4 flex justify-between items-center'>
+                                             <div className='border border-black p-4 flex justify-between items-center rounded-2xl'>
 
                                               <div className='flex  gap-5 items-center'>
                                                            <div>
-                                                     <img width={50} src="https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400" alt="" />
+                                                     <img width={50} src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400" alt="" />
                                               </div>
                                               <div>
-                                                 <p>$599.99</p>
+                                                 <p className='text-[#C8F400] font-bold'>$599.99</p>
                                               </div>
                                               </div>
 
-                                              <div>
+                                      <div className='hover:bg-[#C8F400] p-2 rounded-2xl cursor-pointer' onClick={()=>naviagte("/main/shop")} >
                                                   <ShoppingCart />
                                               </div>
                                            
@@ -248,18 +228,17 @@ const Homepage = () => {
 
                                     <div>
                                        <div className="first p-4 ">
-                                             <div className='border border-black p-4 flex justify-between items-center'>
+                                             <div className='border border-black p-4 flex justify-between items-center rounded-2xl'>
 
                                               <div className='flex  gap-5 items-center'>
                                                            <div>
-                                                     <img width={50} src="https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400" alt="" />
+                                                     <img width={50} src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=400" alt="" />
                                               </div>
                                               <div>
-                                                 <p>$599.99</p>
+                                                 <p className='text-[#C8F400] font-bold'>$599.99</p>
                                               </div>
                                               </div>
-
-                                              <div>
+  <div className='hover:bg-[#C8F400] p-2 rounded-2xl cursor-pointer' onClick={()=>naviagte("/main/shop")}>
                                                   <ShoppingCart />
                                               </div>
                                            
@@ -271,18 +250,18 @@ const Homepage = () => {
 
                                     <div>
                                        <div className="first p-4 ">
-                                             <div className='border border-black p-4 flex justify-between items-center'>
+                                             <div className='border border-black p-4 flex justify-between items-center rounded-2xl'>
 
                                               <div className='flex  gap-5 items-center'>
                                                            <div>
-                                                     <img width={50} src="https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400" alt="" />
+                                                     <img width={50} src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400" alt="" />
                                               </div>
                                               <div>
-                                                 <p>$599.99</p>
+                                                 <p className='text-[#C8F400] font-bold'>$599.99</p>
                                               </div>
                                               </div>
 
-                                              <div>
+                                       <div className='hover:bg-[#C8F400] p-2 rounded-2xl cursor-pointer'onClick={()=>naviagte("/main/shop")} >
                                                   <ShoppingCart />
                                               </div>
                                            
@@ -294,21 +273,43 @@ const Homepage = () => {
 
                                     <div>
                                        <div className="first p-4 ">
-                                             <div className='border border-black p-4 flex justify-between items-center'>
+                                             <div className='border border-black p-4 flex justify-between items-center rounded-2xl'>
 
                                               <div className='flex  gap-5 items-center'>
                                                            <div>
-                                                     <img width={50} src="https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400" alt="" />
+                                                     <img width={50} src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400" alt="" />
                                               </div>
                                               <div>
-                                                 <p>$599.99</p>
+                                                 <p className='text-[#C8F400] font-bold'>$599.99</p>
                                               </div>
                                               </div>
 
-                                              <div>
+                                           <div className='hover:bg-[#C8F400] p-2 rounded-2xl cursor-pointer' onClick={()=>naviagte("/main/shop")}>
                                                   <ShoppingCart />
                                               </div>
                                            
+                                              
+                                             </div>
+                                       </div>
+                                  </div>
+
+
+                                    <div>
+                                       <div className="first p-4 ">
+                                             <div className='border border-black p-4 flex justify-between items-center rounded-2xl'>
+
+                                              <div className='flex  gap-5 items-center'>
+                                                           <div>
+                                                     <img width={50} src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400" alt="" />
+                                              </div>
+                                              <div>
+                                                 <p className='text-[#C8F400] font-bold'>$599.99</p>
+                                              </div>
+                                              </div>
+
+                                         <div className='hover:bg-[#C8F400] p-2 rounded-2xl cursor-pointer' onClick={()=>naviagte("/main/shop")} >
+                                                  <ShoppingCart />
+                                              </div>
                                               
                                              </div>
                                        </div>
@@ -320,26 +321,26 @@ const Homepage = () => {
                          <div className="right">
                                 
                                
- <div className='bg-white text-black  '>
+ <div className='bg-white text-black  rounded-2xl '>
                                   <div className='flex justify-between px-3 mb-8'>
-                                       <h1 className='mt-8'>New Arrivals</h1>
-                                       <p className='mt-8 flex gap-2 cursor-pointer'>See all <MoveRight></MoveRight> </p>
+                                       <h1 className='mt-8  font-bold text-[#C8F400]'>New Arrivals</h1>
+                                       <p className='mt-8 flex gap-2 cursor-pointer text-[#C8F400]'  onClick={()=>naviagte("/main/shop")} >See all <MoveRight></MoveRight> </p>
                                   </div>
 
                                   <div>
                                        <div className="first p-4 ">
-                                             <div className='border border-black p-4 flex justify-between items-center'>
+                                             <div className='border border-black p-4 flex justify-between items-center rounded-2xl'>
 
                                               <div className='flex  gap-5 items-center'>
                                                            <div>
-                                                     <img width={50} src="https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400" alt="" />
+                                                     <img width={50} src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400" alt="" />
                                               </div>
                                               <div>
-                                                 <p>$599.99</p>
+                                                 <p className='text-[#C8F400] font-bold'>$599.99</p>
                                               </div>
                                               </div>
 
-                                              <div>
+                                           <div className='hover:bg-[#C8F400] p-2 rounded-2xl cursor-pointer'onClick={()=>naviagte("/main/shop")} >
                                                   <ShoppingCart />
                                               </div>
                                            
@@ -350,41 +351,18 @@ const Homepage = () => {
 
                                     <div>
                                        <div className="first p-4 ">
-                                             <div className='border border-black p-4 flex justify-between items-center'>
+                                             <div className='border border-black p-4 flex justify-between items-center rounded-2xl'>
 
                                               <div className='flex  gap-5 items-center'>
                                                            <div>
-                                                     <img width={50} src="https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400" alt="" />
+                                                     <img width={50} src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400" alt="" />
                                               </div>
                                               <div>
-                                                 <p>$599.99</p>
+                                                 <p className='text-[#C8F400] font-bold'>$599.99</p>
                                               </div>
                                               </div>
 
-                                              <div>
-                                                  <ShoppingCart />
-                                              </div>
-                                           
-                                              
-                                             </div>
-                                       </div>
-                                  </div>
-
-
-                                    <div>
-                                       <div className="first p-4 ">
-                                             <div className='border border-black p-4 flex justify-between items-center'>
-
-                                              <div className='flex  gap-5 items-center'>
-                                                           <div>
-                                                     <img width={50} src="https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400" alt="" />
-                                              </div>
-                                              <div>
-                                                 <p>$599.99</p>
-                                              </div>
-                                              </div>
-
-                                              <div>
+                                          <div className='hover:bg-[#C8F400] p-2 rounded-2xl cursor-pointer' onClick={()=>naviagte("/main/shop")}>
                                                   <ShoppingCart />
                                               </div>
                                            
@@ -396,18 +374,18 @@ const Homepage = () => {
 
                                     <div>
                                        <div className="first p-4 ">
-                                             <div className='border border-black p-4 flex justify-between items-center'>
+                                             <div className='border border-black p-4 flex justify-between items-center rounded-2xl'>
 
                                               <div className='flex  gap-5 items-center'>
                                                            <div>
-                                                     <img width={50} src="https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400" alt="" />
+                                                     <img width={40} src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400" alt="" />
                                               </div>
                                               <div>
-                                                 <p>$599.99</p>
+                                                 <p className='text-[#C8F400] font-bold'>$599.99</p>
                                               </div>
                                               </div>
 
-                                              <div>
+                                         <div className='hover:bg-[#C8F400] p-2 rounded-2xl cursor-pointer' onClick={()=>naviagte("/main/shop")}>
                                                   <ShoppingCart />
                                               </div>
                                            
@@ -419,18 +397,38 @@ const Homepage = () => {
 
                                     <div>
                                        <div className="first p-4 ">
-                                             <div className='border border-black p-4 flex justify-between items-center'>
+                                             <div className='border border-black p-4 flex justify-between items-center rounded-2xl'>
 
                                               <div className='flex  gap-5 items-center'>
                                                            <div>
-                                                     <img width={50} src="https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400" alt="" />
+                                                     <img width={40} src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=400" alt="" />
                                               </div>
                                               <div>
-                                                 <p>$599.99</p>
+                                                 <p className='text-[#C8F400] font-bold'>$599.99</p>
+                                              </div>
+                                              </div>
+  <div className='hover:bg-[#C8F400] p-2 rounded-2xl cursor-pointer'onClick={()=>naviagte("/main/shop")} >
+                                                  <ShoppingCart />
+                                              </div>
+                                             </div>
+                                       </div>
+                                  </div>
+
+
+                                    <div>
+                                       <div className="first p-4 ">
+                                             <div className='border border-black p-4 flex justify-between items-center rounded-2xl'>
+
+                                              <div className='flex  gap-5 items-center'>
+                                                           <div>
+                                                     <img width={50} src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400" alt="" />
+                                              </div>
+                                              <div>
+                                                 <p className='text-[#C8F400] font-bold'>$599.99</p>
                                               </div>
                                               </div>
 
-                                              <div>
+                                              <div className='hover:bg-[#C8F400] p-2 rounded-2xl cursor-pointer'onClick={()=>naviagte("/main/shop")} >
                                                   <ShoppingCart />
                                               </div>
                                            
@@ -442,18 +440,18 @@ const Homepage = () => {
 
                                     <div>
                                        <div className="first p-4 ">
-                                             <div className='border border-black p-4 flex justify-between items-center'>
+                                             <div className='border border-black p-4 flex justify-between items-center rounded-2xl'>
 
                                               <div className='flex  gap-5 items-center'>
                                                            <div>
-                                                     <img width={50} src="https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400" alt="" />
+                                                     <img width={40} src="https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400" alt="" />
                                               </div>
                                               <div>
-                                                 <p>$599.99</p>
+                                                 <p className='text-[#C8F400] font-bold'>$599.99</p>
                                               </div>
                                               </div>
 
-                                              <div>
+                                               <div className='hover:bg-[#C8F400] p-2 rounded-2xl cursor-pointer' onClick={()=>naviagte("/main/shop")}>
                                                   <ShoppingCart />
                                               </div>
                                            
@@ -473,7 +471,7 @@ const Homepage = () => {
                            <div>
                                   <div className="first-box  flex justify-between p-5">
 
-                                    <div className='flex gap-6 items-center border px-16 rounded-xl py-7 border-white'>
+                                    <div className='flex gap-6 items-center border px-20 rounded-2xl py-7 border-white'>
                                                <div>
                                                  <Zap></Zap>
                                               </div>
@@ -484,7 +482,7 @@ const Homepage = () => {
                                               </div>
                                     </div>
 
-                                       <div className='flex items-center gap-7 border px-16 rounded-xl py-7 border-white'>
+                                       <div className='flex items-center gap-7 border px-20 rounded-2xl py-7 border-white'>
                                                <div>
                                                     <ShieldCheck />
 
@@ -498,7 +496,7 @@ const Homepage = () => {
 
 
 
-                                       <div className='flex gap-6 items-center border px-16 rounded-xl py-7 border-white'>
+                                       <div className='flex gap-6 items-center border px- rounded-2xl py-7 border-white'>
                                                <div>
                                                    <Tag />
                                               </div>

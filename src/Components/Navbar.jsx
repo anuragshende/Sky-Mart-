@@ -1,12 +1,13 @@
 
 import React, { useContext, useState } from 'react'
-import { NavLink } from 'react-router-dom'
+import { NavLink, useNavigate } from 'react-router-dom'
 import {
   LogOut,
   ShoppingCart,
   X,
   Plus,
   Minus,
+  Star,
   Trash2
 } from 'lucide-react'
 
@@ -15,7 +16,9 @@ import { Mystore } from '../Context/Authstore'
 const Navbar = () => {
 
 
-  let {cartOpen,setCartOpen} = useContext(Mystore)
+  let {cartOpen,setCartOpen,setloginpage} = useContext(Mystore)
+
+  let navigate = useNavigate()
 
   const {
     cart,
@@ -26,6 +29,11 @@ const Navbar = () => {
     totalItems
   } = useContext(Mystore)
 
+  const logout = ()=>{
+   setloginpage(null);
+      navigate("/")
+  }
+
   return (
     <>
 
@@ -33,8 +41,12 @@ const Navbar = () => {
       <div className='flex justify-between items-center p-3'>
 
         {/* Logo */}
-        <div>
-          <h1>Sky <span>Mart</span></h1>
+        <div className='flex gap-3 items-center cursor-pointer'>
+          <div className='bg-[#C8F400] p-2 rounded-xl'>
+            <Star></Star>
+          </div>
+        
+          <h1 className='font-bold text-xl'>Sky<span className='text-[#C8F400]'>Mart</span></h1>
         </div>
 
         {/* Navigation Links */}
@@ -47,7 +59,7 @@ const Navbar = () => {
             end
             to="/main"
           >
-            Home
+           <p className='text-xl font-serif'>Home</p>
           </NavLink>
 
           <NavLink
@@ -56,16 +68,15 @@ const Navbar = () => {
             }
             to="/main/shop"
           >
-            Shop
+           <p className='text-xl font-serif'>Shop</p>
           </NavLink>
 
-          <NavLink
-            className={({ isActive }) =>
+          <NavLink   className={({ isActive }) =>
               isActive ? "text-[#E2FF66] font-bold" : "text-white"
             }
             to="/main/about"
           >
-            About
+          <p className='font-serif text-xl'> About</p>
           </NavLink>
 
         </div>
@@ -73,11 +84,11 @@ const Navbar = () => {
         {/* User and Icons */}
         <div className='flex gap-6 items-center'>
 
-          <h3>Anurag Shende</h3>
+          <h3 className='border border-gray-500 p-3 rounded-2xl'>Anurag Shende</h3>
 
           {/* Shopping Cart Icon */}
           <div
-            className='relative cursor-pointer'
+            className='relative cursor-pointer border border-gray-500 p-2 rounded-xl'
             onClick={() => setCartOpen(true)}
           >
 
@@ -89,8 +100,11 @@ const Navbar = () => {
 
           </div>
 
-          <div className='cursor-pointer'>
-            <LogOut />
+          <div className='cursor-pointer border border-gray-600 p-2 rounded-xl '>
+            <div onClick={logout}>
+                <LogOut />
+            </div>
+       
           </div>
 
         </div>

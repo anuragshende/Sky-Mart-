@@ -22,7 +22,11 @@ export default {
 
       animation: {
         slideIn: 'slideIn 0.3s ease-out'
-      }
+      },
+
+       fontFamily: {
+        syne: ['Syne', 'sans-serif'],
+      },
 
     },
   },

@@ -11,6 +11,7 @@ export const Mystore = createContext();
     const [sortBy, setSortBy] = useState("featured");
       const [cart, setCart] = useState([]);
         const [cartOpen, setCartOpen] = useState(false)
+         const [products, setproducts] = useState([]);
 
        // Add Product
   const addToCart = (product) => {
@@ -94,5 +95,7 @@ export const Mystore = createContext();
                              totalItems,
                              cartOpen,
                              setCartOpen,
+                             products,
+                             setproducts,
         }}>{children}</Mystore.Provider>
  }

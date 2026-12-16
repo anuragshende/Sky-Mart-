@@ -1,10 +1,15 @@
 import React from 'react'
 import Navbar from '../Components/Navbar'
-import { Zap,Box,Users,Star,BusFront,ShieldCheck ,MoveRight} from 'lucide-react'
+import { Zap,Box,Users,Star,BusFront,ShieldCheck ,MoveRight,Bus, HeartHandshake } from 'lucide-react'
+import { useNavigate } from 'react-router-dom'
 
 const Aboutpage = () => {
+       
+  let naviagte = useNavigate()
+
   return (
     <div>
+
        
        <Navbar></Navbar>
               
@@ -12,7 +17,10 @@ const Aboutpage = () => {
 
                 <div className='flex justify-center flex-col'>
                            <div className='text-center flex justify-center  mb-8'>
-                                  <Zap></Zap>
+                            <div className='bg-[#C6F100] p-4 rounded-2xl text-black cursor-pointer'>
+                                     <Zap></Zap>
+                            </div>
+                               
                            </div>
 
                            <div>
@@ -33,7 +41,7 @@ const Aboutpage = () => {
 
                    <div className='flex  justify-between' >
                         <div className='border border-white w-56 h-40 p-11  rounded-2xl'>
-                                <div className='flex justify-center mb-2 ' >
+                                <div className='flex justify-center mb-2  text-[#C6F100]' >
                                  <Box></Box>
                                 </div>
 
@@ -48,7 +56,7 @@ const Aboutpage = () => {
 
                      <div className='flex  justify-between' >
                         <div className='border border-white w-56 h-40 p-11  rounded-2xl'>
-                                <div className='flex justify-center mb-2 ' >
+                                <div className='flex justify-center mb-2 text-[#C6F100]' >
                                  <Users />
                                 </div>
 
@@ -66,7 +74,7 @@ const Aboutpage = () => {
 
                      <div className='flex  justify-between' >
                         <div className='border border-white w-56 h-40 p-11  rounded-2xl'>
-                                <div className='flex justify-center mb-2 ' >
+                                <div className='flex justify-center mb-2  text-[#C6F100]' >
                                 <Star></Star>
                                 </div>
 
@@ -83,7 +91,7 @@ const Aboutpage = () => {
 
                      <div className='flex  justify-between' >
                         <div className='border border-white w-56 h-40 p-11  rounded-2xl'>
-                                <div className='flex justify-center mb-2 ' >
+                                <div className='flex justify-center mb-2  text-[#C6F100]' >
                                  <BusFront />
                                 </div>
 
@@ -98,20 +106,20 @@ const Aboutpage = () => {
 
                       </div>
 
-                      <div className='mb-6'>
+                      <div className='mb-24'>
                            <div className='flex justify-center '>
 
                                   <div className='border border-white rounded-2xl border-2 w-[66rem] py-10'>
                                              
                                               <div>
-                                                <h1 className='text-2xl mb-5  px-2'>Our Story</h1>
+                                                <h1 className='text-3xl mb-5  px-2 font-sans'>Our Story</h1>
                                               </div>
 
                                               <div>
-                                                 <p className='p-2 mb-3 text-gray-500 '>SkyMart started in 2022 as a small side project — two engineers tired of bloated, slow e-commerce experiences. We asked ourselves: <br /> what if shopping online was actually enjoyable? <br />    </p>
-                                                 <p className='p-2 mb-2 text-gray-500'> Three years later, SkyMart serves over 50,000 customers across the country. We stock electronics, fashion, jewelry, and everyday essentials — all at prices that don't require a second mortgage. </p>
+                                                 <p className='p-2 mb-3 text-gray-500 font-serif '>SkyMart started in 2022 as a small side project — two engineers tired of bloated, slow e-commerce experiences. We asked ourselves: <br /> what if shopping online was actually enjoyable? <br />    </p>
+                                                 <p className='p-2 mb-2 text-gray-500 font-serif'> Three years later, SkyMart serves over 50,000 customers across the country. We stock electronics, fashion, jewelry, and everyday essentials — all at prices that don't require a second mortgage. </p>
                               
-                                                  <p className='p-2  text-gray-500'>   We're still the same team at heart: obsessed with speed, transparency, and making you feel good about every purchase you make here.</p>                                              
+                                                  <p className='p-2  text-gray-500 font-serif'>   We're still the same team at heart: obsessed with speed, transparency, and making you feel good about every purchase you make here.</p>                                              
 
                                               </div>
                                   </div>
@@ -122,54 +130,55 @@ const Aboutpage = () => {
 
                                        <div>
                                                      <div className='text-center mb-10'>
-                                                       <h1 className='text-2xl'>What We Stand For</h1>
+                                                       <h1 className='text-3xl font-bold mb-10'>What We Stand For</h1>
                                                      </div>
 
                                                      <div className='flex justify-center'>
                                                                   <div className='grid grid-cols-2 gap-5' >
 
                                                       <div className='border border-white border-1 w-[26rem] rounded-xl flex'>
-                                                             <div className='p-4'>
-                                                                         <ShieldCheck />
+                                                             <div className='p-4  text-[#C6F100]'>
+                                                                         < ShieldCheck />
                                                                   </div>
 
                                                                   <div className='p-3'>
                                                                      <h1>Trust</h1>
-                                                                     <p className='text-gray-600'>Every product is verified for quality and authenticity <br /> before listing.</p>
+                                                                     <p className='text-gray-600'>Every product is verified for quality and authenticity before listing.</p>
                                                                   </div>
 
                                                       </div>
 
                                                         <div className='border border-white border-1 w-[26rem] rounded-xl flex '>
-                                                             <div className='p-4'>
-                                                                         <ShieldCheck />
+                                                             <div className='p-4 text-[#C6F100]'>
+                                                                            <Bus />
+
                                                                   </div>
                                                                   <div className='p-3'>
-                                                                     <h1>Trust</h1>
-                                                                     <p className='text-gray-600'>Every product is verified for quality and authenticity <br /> before listing.</p>
+                                                                     <h1>Speed</h1>
+                                                                     <p className='text-gray-600'>We obsess over delivery times so your orders arrive when promised.</p>
                                                                   </div>
 
                                                       </div>
 
                                                         <div className='border border-white border-1 w-[26rem] rounded-xl flex '>
-                                                             <div className='p-4'>
-                                                                         <ShieldCheck />
+                                                             <div className='p-4 text-[#C6F100]'>
+                                                                          <HeartHandshake />
                                                                   </div>
                                                                   <div className='p-3'>
-                                                                     <h1>Trust</h1>
-                                                                     <p className='text-gray-600'>Every product is verified for quality and authenticity <br /> before listing.</p>
+                                                                     <h1>Community</h1>
+                                                                     <p className='text-gray-600'>Built around real customer feedback, not just business metrics</p>
                                                                   </div>
 
                                                       </div>
 
 
   <div className='border border-white border-1 w-[26rem] rounded-xl flex '>
-                                                             <div className='p-4'>
-                                                                         <ShieldCheck />
+                                                             <div className='p-4 text-[#C6F100]'>
+                                                                         <Star></Star>
                                                                   </div>
                                                                   <div className='p-3'>
-                                                                     <h1>Trust</h1>
-                                                                     <p className='text-gray-600'>Every product is verified for quality and authenticity <br /> before listing.</p>
+                                                                     <h1 >Quality</h1>
+                                                                     <p className='text-gray-600'>We curate the best — no filler, no junk, just great products.</p>
                                                                   </div>
 
                                                       </div>
@@ -187,12 +196,12 @@ const Aboutpage = () => {
                       <section className='mb-20'> 
                              <div>
                                          <div>
-                                              <h1 className='text-center mb-10 text-3xl'>Meet the Team</h1>
+                                              <h1 className='text-center  mb-10 text-3xl font-bold font-serif'>Meet the Team</h1>
                                          </div>
 
                                          <div className='flex justify-evenly'>
 
-                                           <div className='border border-white w-60 text-center p-5 rounded-2xl'>
+                                           <div className='border border-white w-60 text-center p-5 rounded-3xl'>
                                               <div className='flex justify-center '> 
                                                 <h1 className='bg-[#C8F400] text-2xl mb-3 py-4 rounded-2xl w-16'>A</h1>
                                               </div>
@@ -202,9 +211,9 @@ const Aboutpage = () => {
                                               </div>
                                          </div>
                                          
-                                            <div className='border border-white w-60 text-center p-5 rounded-2xl'>
+                                            <div className='border border-white w-60 text-center p-5 rounded-3xl'>
                                               <div className='flex justify-center '> 
-                                                <h1 className='bg-[#A855F7] text-2xl mb-3 py-4 rounded-2xl w-16'>R</h1>
+                                                <h1 className='bg-[#A855F7] text-2xl mb-3 py-4 rounded-3xl w-16'>R</h1>
                                               </div>
                                               <div>
                                                 <h4>Rohan Verma</h4>
@@ -214,7 +223,7 @@ const Aboutpage = () => {
 
 
 
-   <div className='border border-white w-60 text-center p-5 rounded-2xl'>
+   <div className='border border-white w-60 text-center p-5 rounded-3xl'>
                                               <div className='flex justify-center '> 
                                                 <h1 className='bg-[#3B82F6] text-2xl mb-3 py-4 rounded-2xl w-16'>p</h1>
                                               </div>
@@ -227,7 +236,7 @@ const Aboutpage = () => {
 
 
 
-   <div className='border border-white w-60 text-center p-5 rounded-2xl'>
+   <div className='border border-white w-60 text-center p-5 rounded-3xl'>
                                               <div className='flex justify-center '> 
                                                 <h1 className='bg-[#F43F5E] text-2xl mb-3 py-4 rounded-2xl w-16'>S</h1>
                                               </div>
@@ -254,17 +263,17 @@ const Aboutpage = () => {
                                 <div>
                                           <div className='flex  justify-center   '>
 
-                                            <div className=' w-[70rem] border border-gray-400 py-11 rounded-2xl '>
+                                            <div className=' w-[70rem] border border-gray-400 py-11 rounded-3xl '>
                                                         <div className='text-center mb-3'>
-                                                  <h1 className='text-3xl font-serif'>Ready to shop?</h1>
+                                                  <h1 className='text-3xl font-serif font-bold'>Ready to shop?</h1>
                                                  </div>
 
                                                  <div className='text-center mb-9'>
-                                                    <p className='text-gray-600'>Explore thousands of products at unbeatable prices.</p>
+                                                    <p className='text-gray-600 text-xl'>Explore thousands of products at unbeatable prices.</p>
                                                  </div>
 
                                                  <div className='flex gap-5 justify-center' >
-                                                         <button className='bg-[#C8F400] text-black font-serif text-xl px-5 py-3 rounded-2xl'>Browser Products</button>
+                                                         <button className='bg-[#C8F400] text-black font-serif text-xl px-5 py-3 rounded-2xl ' onClick={()=>naviagte("/main/shop")}>Browser Products</button>
                                                         
                                                  </div>
                                             </div>

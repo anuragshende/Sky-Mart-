@@ -4,7 +4,7 @@ import 'remixicon/fonts/remixicon.css'
 import { useNavigate } from 'react-router-dom'
 import { useForm } from 'react-hook-form'
 import { Mystore } from '../Context/Authstore'
-
+import {Star} from "lucide-react"
 const Loginpage = () => {
 
 
@@ -20,6 +20,9 @@ const Loginpage = () => {
 
   // Login Submit Function
   const loginform = (data) => {
+        
+   
+      
 
         let user = registerpage.find((val) =>{
              return val.email === data.email && val.password === data.password
@@ -47,14 +50,19 @@ const Loginpage = () => {
 
           <div className='gap-5 p-3'>
 
-            <div className='pt-4'>
-              <h1 className='text-2xl font-normal'>
-                Sky <span className="text-[#B8E001]">Mart</span>
+            <div className='pt-4 flex gap-5 items-center'>
+           
+                   
+              <div className='bg-[#d4ff16] p-3 rounded-2xl text-black'>
+                      <Star></Star>
+              </div  >
+             
+              <h1 className='text-3xl font-bold'>Sky <span className="text-[#d0ff00]">Mart</span>
               </h1>
             </div>
 
             <div className='py-8'>
-              <h1 className='text-4xl text-[#B8E001] font-bold font-serif'>
+              <h1 className='text-4xl text-[#d2ff09] font-bold font-serif'>
                 Welcome back
               </h1>
             </div>

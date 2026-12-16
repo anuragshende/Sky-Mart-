@@ -27,7 +27,7 @@ const Shoppage = () => {
         <div className="flex flex-col md:flex-row justify-between md:items-center gap-4 mb-8">
 
           <div>
-            <h2 className="text-3xl font-bold text-white">
+            <h2 className="text-3xl font-bold text-white  font-serif">
               All Products
             </h2>   
           </div>
@@ -35,64 +35,66 @@ const Shoppage = () => {
 
 
 
-          <div className='mb-11 border border-black p-4 px-10 rounded-3xl'>
-                
-                <div>
-                         <div className='flex justify-between items-center'>
-                            <div className='flex mr-3'>
-                                 <input
-                                     value={search}
-                                         onChange={(e) => setsearch(e.target.value)}
-                                 className='w-[50rem] border py-1 rounded-xl text-black outline-none  focus:outline-2 focus:outline-[#C8F400]' type="text" placeholder='Search the Products' />
-                            </div>
+      
+<div className="mb-11 rounded-3xl border border-white/10 bg-[#151515] p-5 shadow-xl">
 
-                            <div className=' flex  gap-7'>
-                               
-                                 <div>
-                                <select 
-                                
-                                  name="category"
-                                     id="category"
-                                      value={category}
-                                        onChange={(e) => setCategory(e.target.value)}
-                                className='text-black border py-1 px-3 rounded-xl outline-none  focus:outline-2 focus:outline-[#C8F400]'>
-                                   <option  value="all">All categories</option>
-                                   <option value="beauty">Beauty</option>
-                                   <option value="groceries">Groceries</option>
-                                   <option value="furniture">Furniture</option>
-                                </select>
-                            </div>
-                            <div>
-                                  <select
-                                     value={sortBy}
-  onChange={(e) => setSortBy(e.target.value)}
-                                  className='text-black border py-1 px-2 outline-none rounded-xl'>
-                                   <option value="feacture">Feacture</option>
-                                   <option value="low-high">Price:Low - High</option>
-                                   <option value="high-low">Price:High-Low</option>
-                                   <option value="top rated">Top Rated</option>
-                                   <option value="lowest rated">Lowest Rated</option>
-                                 
-                                </select>
-                            </div>
+  <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-5">
 
+    {/* Search Bar */}
+    <div className="relative flex-1">
+      <input
+        value={search}
+        onChange={(e) => setsearch(e.target.value)}
+        type="text"
+        placeholder="Search products..."
+        className="w-full bg-[#222222] text-white border border-white/10 py-3 pl-5 pr-4 rounded-2xl outline-none transition-all duration-300 focus:border-[#C8F400] focus:ring-2 focus:ring-[#C8F400]/20 placeholder:text-gray-500"
+      />
+    </div>
 
-                            </div>
+    {/* Filters */}
+    <div className="flex flex-wrap items-center gap-3">
 
-                            {showReset && (
-  <button
-    onClick={resetFilters}
-    className="bg-[#C8F400] text-black px-4 py-2 rounded-xl font-semibold hover:bg-lime-500 transition"
-  >
-    Reset Filters
-  </button>
-)}
+      {/* Category */}
+      <select
+        name="category"
+        id="category"
+        value={category}
+        onChange={(e) => setCategory(e.target.value)}
+        className="bg-[#222222] text-white border border-white/10 py-3 px-4 rounded-2xl outline-none cursor-pointer hover:border-[#C8F400] focus:border-[#C8F400] transition-all"
+      >
+        <option value="all">All Categories</option>
+        <option value="beauty">Beauty</option>
+        <option value="groceries">Groceries</option>
+        <option value="furniture">Furniture</option>
+      </select>
 
-                          
-                         </div>
-                </div>
-                
-          </div>
+      {/* Sorting */}
+      <select
+        value={sortBy}
+        onChange={(e) => setSortBy(e.target.value)}
+        className="bg-[#222222] text-white border border-white/10 py-3 px-4 rounded-2xl outline-none cursor-pointer hover:border-[#C8F400] focus:border-[#C8F400] transition-all"
+      >
+        <option value="featured">Featured</option>
+        <option value="low-high">Price: Low - High</option>
+        <option value="high-low">Price: High - Low</option>
+        <option value="top rated">Top Rated</option>
+        <option value="lowest rated">Lowest Rated</option>
+      </select>
+
+      {/* Reset Button */}
+      {showReset && (
+        <button
+          onClick={resetFilters}
+          className="bg-[#C8F400] text-black px-5 py-3 rounded-2xl font-bold hover:bg-white hover:scale-105 transition-all duration-300"
+        >
+          Reset Filters
+        </button>
+      )}
+
+    </div>
+  </div>
+</div>
+
 
         {/* API Products */}
         <Products />
