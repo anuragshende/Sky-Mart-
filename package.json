@@ -16,7 +16,9 @@
     "react-dom": "^19.1.1",
     "react-hook-form": "^7.93.0",
     "react-router-dom": "^7.18.7",
-    "remixicon": "^4.9.1"
+    "react-toastify": "^11.2.0",
+    "remixicon": "^4.9.1",
+    "sonner": "^2.0.8"
   },
   "devDependencies": {
     "@eslint/js": "^9.36.0",

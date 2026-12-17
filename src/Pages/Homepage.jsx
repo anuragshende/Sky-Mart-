@@ -29,35 +29,35 @@ const Homepage = () => {
                   <div className='flex  justify-between p-7'>
                           <div>
                           <div className='mt-3 mb-2'>
-                             <h1 className='font-sans font-normal text-xl text-[#E2FF66] '>Good morning 👋</h1>
+                             <h1 className='font-syne font-normal text-xl text-[#E2FF66]  '>Good morning 👋</h1>
                           </div>
 
                             <div className='mt-3 mb-5'>
-                               <h1 className='text-4xl font-sans font-bold'>   Welcome back, <br />  <span className='text-[#E2FF66] font-sans ' >{lastUser?.name} </span></h1>
+                               <h1 className='text-4xl font-bold font-syne'>   Welcome back, <br />  <span className='text-[#E2FF66] font-sans ' >{lastUser?.name} </span></h1>
                             </div>
 
                             <div className='mb-6'>
-                              <p className='font-sans font-normal text-gray-400'>Discover today's picks — hand-curated products across <br /> electronics, fashion, and more.</p>
+                              <p className=' font-normal text-gray-400 font-syne'>Discover today's picks — hand-curated products across <br /> electronics, fashion, and more.</p>
                             </div>
 
                             <div  className='mb-5'> 
                                    
                                    <div className='flex gap-10 '>
-                                    <button onClick={()=>naviagte("/main/shop")}  className='bg-[#bde607] text-sm text-black px-8  font-bold rounded-xl py-3'>Shop Now</button>
-                                    <button  onClick={()=>naviagte("/main/shop")} className='border border-white border-1 px-8 font-sans font-normal rounded-xl'>View All Products</button>
+                                    <button onClick={()=>naviagte("/main/shop")}  className='bg-[#bde607] text-sm text-black px-8  font-bold rounded-xl py-3 font-syne'>Shop Now</button>
+                                    <button  onClick={()=>naviagte("/main/shop")} className='border border-white border-1 px-8 font-normal rounded-xl font-syne'>View All Products</button>
                                    </div>
                             </div>
                      </div>
 
                      <div className='flex flex-col mt-4 gap-4'>
                                  <div className='bg-[#23280F] h-24  w-52 rounded-xl text-center flex flex-col justify-center mb-4'>
-                                      <h1 className='text-[#bde607] font-bold text-2xl '>20+</h1>
-                                      <p className='text-xs'>Products Available</p>
+                                      <h1 className='text-[#bde607] font-bold text-2xl font-syne '>20+</h1>
+                                      <p className='text-xs font-syne'>Products Available</p>
                                  </div>
 
                                  <div className='border border-white  h-24 text-center flex flex-col justify-center rounded-xl'>
-                                    <h1 className='text-2xl'>Free</h1>
-                                    <p>Delivery on ₹999+</p>
+                                    <h1 className='text-2xl font-syne'>Free</h1>
+                                    <p className='font-syne'>Delivery on ₹999+</p>
                                  </div>
                      </div>
 
@@ -77,9 +77,9 @@ const Homepage = () => {
                                 </div>
 
                                 <div>
-                                  <h1 className='text-center font-bold'>0</h1>
-                                  <h4 className='text-gray-500'>Cart item</h4>
-                                  <p className='text-sm text-gray-600'>In your bag</p>
+                                  <h1 className='text-center font-bold font-syne'>0</h1>
+                                  <h4 className='text-gray-500 font-syne'>Cart item</h4>
+                                  <p className='text-sm text-gray-600 font-syne'>In your bag</p>
                                 </div>
                           </div>
 
@@ -89,9 +89,9 @@ const Homepage = () => {
                                 </div>
 
                                 <div>
-                                  <h1 className='font-bold'>$0.00</h1>
-                                  <h4 className='text-gray-500'>Cart Value</h4>
-                                  <p className='text-sm text-gray-600'>Ready to checkout</p>
+                                  <h1 className='font-bold font-syne'>$0.00</h1>
+                                  <h4 className='text-gray-500 font-syne'>Cart Value</h4>
+                                  <p className='text-sm text-gray-600 font-syne'>Ready to checkout</p>
                                 </div>
                           </div>
                        
@@ -101,9 +101,9 @@ const Homepage = () => {
                                 </div>
 
                                 <div>
-                                  <h1 className=' font-bold'>5</h1>
-                                  <h4 className='text-gray-500'>Top Products</h4>
-                                  <p className='text-sm text-gray-600'>Highly rated</p>
+                                  <h1 className=' font-bold font-syne'>5</h1>
+                                  <h4 className='text-gray-500 font-syne'>Top Products</h4>
+                                  <p className='text-sm text-gray-600 font-syne'>Highly rated</p>
                                 </div>
                           </div>
 
@@ -127,15 +127,15 @@ const Homepage = () => {
                    <div className='section-3 mt-10 '>
                            
                            <div className='p-4 flex justify-between items-center' >
-                            <h1 className='text-2xl'>Shop by Category</h1>
+                            <h1 className='text-2xl font-syne'>Shop by Category</h1>
                             <p className='flex text-xm cursor-pointer items-center gap-2'>view all  <span><MoveRight /></span> </p>
                            </div>
 
                            <div className='grid grid-cols-4 gap-6 p-4'>
                                   <div className="mt-6  bg-white text-black p-7 text-center rounded-2xl cursor-pointer hover:translate-y-2 hover:bg-slate-100">
                                            <span>💻</span>
-                                             <h4>Electronics</h4>
-                                             <p>17 items</p>
+                                             <h4 className='font-syne'>Electronics</h4>
+                                             <p className='font-syne'>17 items</p>
                                   </div>
 
                                   <div className="mt-6  bg-white text-black p-7 text-center rounded-2xl cursor-pointer hover:translate-y-2  hover:bg-slate-100">
@@ -177,8 +177,8 @@ const Homepage = () => {
                          <div className="left">
                              <div className='bg-white text-black  rounded-2xl '>
                                   <div className='flex justify-between px-3 mb-8'>
-                                       <h1 className='mt-8 text-black text-[20px] flex items-center gap-4 font-bold font-serif '><Star /> Top Rated</h1>
-                                       <p className='mt-8 flex gap-2 cursor-pointer text-[#C8F400] font-bold text-xl' onClick={()=>naviagte("/main/shop")} >see all <MoveRight></MoveRight> </p>
+                                       <h1 className='mt-8 text-black text-[20px] flex items-center gap-4 font-bold font-syne '><Star /> Top Rated</h1>
+                                       <p className='mt-8 flex gap-2 cursor-pointer text-[#C8F400] font-bold text-xl font-syne' onClick={()=>naviagte("/main/shop")} >see all <MoveRight></MoveRight> </p>
                                   </div>
 
                                   <div>
@@ -190,7 +190,7 @@ const Homepage = () => {
                                                      <img width={50} src="https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400" alt="" />
                                               </div>
                                               <div>
-                                                 <p className='text-[#C8F400]'>$599.99</p>
+                                                 <p className='text-[#C8F400] font-syne'>$599.99</p>
                                               </div>
                                               </div>
 
@@ -323,8 +323,8 @@ const Homepage = () => {
                                
  <div className='bg-white text-black  rounded-2xl '>
                                   <div className='flex justify-between px-3 mb-8'>
-                                       <h1 className='mt-8  font-bold text-[#C8F400]'>New Arrivals</h1>
-                                       <p className='mt-8 flex gap-2 cursor-pointer text-[#C8F400]'  onClick={()=>naviagte("/main/shop")} >See all <MoveRight></MoveRight> </p>
+                                       <h1 className='mt-8  font-bold font-syne'>New Arrivals</h1>
+                                       <p className='mt-8 flex gap-2 cursor-pointer font-syne text-[#C8F400]'  onClick={()=>naviagte("/main/shop")} >See all <MoveRight></MoveRight> </p>
                                   </div>
 
                                   <div>
@@ -477,8 +477,8 @@ const Homepage = () => {
                                               </div>
 
                                               <div>
-                                                  <h4>Fast Delivery</h4>
-                                                  <p>Same-day on select items</p>
+                                                  <h4 className='font-syne'>Fast Delivery</h4>
+                                                  <p className='font-syne' >Same-day on select items</p>
                                               </div>
                                     </div>
 
@@ -489,21 +489,21 @@ const Homepage = () => {
                                               </div>
 
                                               <div>
-                                                  <h4>Secure Payments</h4>
-                                                  <p>100% encrypted checkout</p>
+                                                  <h4 className='font-syne'>Secure Payments</h4>
+                                                  <p className='font-syne'>100% encrypted checkout</p>
                                               </div>
                                     </div>
 
 
 
-                                       <div className='flex gap-6 items-center border px- rounded-2xl py-7 border-white'>
+                                       <div className='flex gap-6 items-center border px-20 rounded-2xl py-7 border-white'>
                                                <div>
                                                    <Tag />
                                               </div>
 
                                               <div>
-                                                  <h4>Best Prices</h4>
-                                                  <p>Price-match guarantee</p>
+                                                  <h4 className='font-syne'>Best Prices</h4>
+                                                  <p className='font-syne'>Price-match guarantee</p>
                                               </div>
                                     </div>
                                               
@@ -517,8 +517,8 @@ const Homepage = () => {
 
                    <div>
                         <div className='flex flex-col justify-center items-center mt-9 mb-4' >
-                               <h1 className='text-[#C8F405] text-xl mb-3'>SkyMart</h1>
-                               <p className='text-sm text-gray-500'>© 2026 SkyMart • Built with React + Redux + TanStack Query</p>
+                               <h1 className='text-[#C8F405] text-xl mb-3 font-syne'>SkyMart</h1>
+                               <p className='text-sm text-gray-500 font-syne'>© 2026 SkyMart • Built with React + Redux + TanStack Query</p>
                         </div>
                    </div>
     </div>

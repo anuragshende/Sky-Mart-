@@ -108,7 +108,7 @@ console.log("Filtered Products:", filterProducts.length);
 
             <div className="bg-black p-5 relative">
 
-              <span className="absolute top-3 left-3 bg-gray-600 text-white text-xs px-3 py-1 rounded-full capitalize">
+              <span className="absolute top-3 left-3 bg-gray-600 font-syne text-white text-xs px-3 py-1 rounded-full capitalize">
                 {val.category}
               </span>
 
@@ -124,17 +124,17 @@ console.log("Filtered Products:", filterProducts.length);
 
             <div className="p-4 text-white">
 
-              <p className="text-gray-500 text-sm mb-2 capitalize">
+              <p className="text-gray-500 text-sm mb-2 capitalize font-syne">
                 {val.category}
               </p>
 
-              <h2 className="text-base font-bold min-h-12 line-clamp-2">
+              <h2 className="text-base font-bold min-h-12 line-clamp-2 font-syne">
                 {val.title}
               </h2>
 
               <div className="flex items-center gap-2 mt-2">
                 <span className="text-yellow-400">★★★★★</span>
-                <span className="text-gray-500 text-xs">
+                <span className="text-gray-500 text-xs font-syne">
                   ({val.rating})
                 </span>
               </div>
@@ -143,7 +143,7 @@ console.log("Filtered Products:", filterProducts.length);
 
               <div className="flex justify-between items-center">
 
-                <h3 className="text-xl font-bold text-lime-400">
+                <h3 className="text-xl font-bold text-lime-400 font-syne">
                   ${val.price}
                 </h3>
 
@@ -152,7 +152,7 @@ console.log("Filtered Products:", filterProducts.length);
                     addToCart(val);
                     setCartOpen(true);
                   }}
-                  className="bg-lime-400 text-black font-semibold px-4 py-2 rounded-full hover:bg-lime-500 transition"
+                  className="bg-lime-400 text-black font-syne font-semibold px-4 py-2 rounded-full hover:bg-lime-500 transition"
                 >
                   🛒 Add
                 </button>

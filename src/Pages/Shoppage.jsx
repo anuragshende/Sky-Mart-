@@ -27,7 +27,7 @@ const Shoppage = () => {
         <div className="flex flex-col md:flex-row justify-between md:items-center gap-4 mb-8">
 
           <div>
-            <h2 className="text-3xl font-bold text-white  font-serif">
+            <h2 className="text-3xl font-bold text-white  font-syne">
               All Products
             </h2>   
           </div>
@@ -55,17 +55,17 @@ const Shoppage = () => {
     <div className="flex flex-wrap items-center gap-3">
 
       {/* Category */}
-      <select
+      <select 
         name="category"
         id="category"
         value={category}
         onChange={(e) => setCategory(e.target.value)}
         className="bg-[#222222] text-white border border-white/10 py-3 px-4 rounded-2xl outline-none cursor-pointer hover:border-[#C8F400] focus:border-[#C8F400] transition-all"
       >
-        <option value="all">All Categories</option>
-        <option value="beauty">Beauty</option>
-        <option value="groceries">Groceries</option>
-        <option value="furniture">Furniture</option>
+        <option value="all" className='font-syne'>All Categories</option>
+        <option value="beauty"className='font-syne'>Beauty</option>
+        <option value="groceries" className='font-syne'>Groceries</option>
+        <option value="furniture" className='font-syne'>Furniture</option>
       </select>
 
       {/* Sorting */}
@@ -74,11 +74,11 @@ const Shoppage = () => {
         onChange={(e) => setSortBy(e.target.value)}
         className="bg-[#222222] text-white border border-white/10 py-3 px-4 rounded-2xl outline-none cursor-pointer hover:border-[#C8F400] focus:border-[#C8F400] transition-all"
       >
-        <option value="featured">Featured</option>
-        <option value="low-high">Price: Low - High</option>
-        <option value="high-low">Price: High - Low</option>
-        <option value="top rated">Top Rated</option>
-        <option value="lowest rated">Lowest Rated</option>
+        <option value="featured" className='font-syne'>Featured</option>
+        <option value="low-high" className='font-syne'>Price: Low - High</option>
+        <option value="high-low" className='font-syne'>Price: High - Low</option>
+        <option value="top rated" className='font-syne'>Top Rated</option>
+        <option value="lowest rated" className='font-syne'>Lowest Rated</option>
       </select>
 
       {/* Reset Button */}

@@ -3,6 +3,7 @@ import React, { useContext } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useForm } from "react-hook-form";
 import { Mystore } from '../Context/Authstore';
+import { toast } from 'react-toastify';
 
 const Registerpage = () => {
 
@@ -17,20 +18,34 @@ const Registerpage = () => {
     reset
   } = useForm();
 
-  const Onsubmit = (data) => {
-     let arr = [...registerpage,data]
-    setregisterpage(arr)
-    alert("RegisterSucessfull");
-    localStorage.setItem("Register User",JSON.stringify(arr))
-    console.log("Reg",arr)
- reset()
-  }
+ const Onsubmit = (data) => {
+
+    const userExists = registerpage.some((user) => {
+        return user.email === data.email;
+    });
+
+    if (userExists) {
+        toast.warning("User Already Exists! Please Login")
+        return;
+    }
+
+    const arr = [...registerpage, data];
+
+    setregisterpage(arr);
+
+    localStorage.setItem("Register User", JSON.stringify(arr));
+
+    toast.success("Registration Successfully")
+
+    reset();
+    navigate("/");
+};
 
   return (
     <div>
 
-      <div className='pt-6'>
-        <h1 className='text-center text-3xl mb-4 font-bold'>
+      <div className=''>
+        <h1 className='text-center text-3xl mb-4 font-bold font-syne'>
           Sky <span className='text-[#B8E001]'>Mart</span>
         </h1>
       </div>
@@ -42,10 +57,10 @@ const Registerpage = () => {
           <div className='border-2 border-gray-700 rounded-2xl w-[26rem] min-h-[30rem] p-3'>
 
             <div>
-              <h2 className='text-3xl pt-8 font-bold font-serif'>
+              <h2 className='text-3xl pt-8 font-bold font-syne mb-1'>
                 Create account
               </h2>
-              <p className='text-sm text-gray-400'>
+              <p className='text-sm text-gray-400 font-syne'>
                 Join SkyMart and start shopping
               </p>
             </div>
@@ -59,7 +74,7 @@ const Registerpage = () => {
                     required: "Name is required"
                   })}
                   type="text"
-                  className='w-full text-black bg-gray-600 border border-gray-500 rounded-2xl p-2 outline-none'
+                  className='w-full text-black font-syne bg-gray-600 border border-gray-500 rounded-2xl p-2 outline-none'
                   placeholder='Full Name'
                 />
 
@@ -80,7 +95,7 @@ const Registerpage = () => {
                     }
                   })}
                   type="email"
-                  className='w-full text-black bg-gray-600 border border-gray-500 rounded-2xl p-2 outline-none'
+                  className='w-full text-black font-syne bg-gray-600 border border-gray-500 rounded-2xl p-2 outline-none'
                   placeholder='Email'
                   autoComplete="new-password"
                 />
@@ -101,7 +116,7 @@ const Registerpage = () => {
                     }
                   })}
                   type="password"
-                  className='w-full text-black bg-gray-600 border border-gray-500 rounded-2xl p-2 outline-none'
+                  className='w-full text-black font-syne bg-gray-600 border border-gray-500 rounded-2xl p-2 outline-none'
                   placeholder='Password'
                 />
 
@@ -113,12 +128,12 @@ const Registerpage = () => {
               <div>
                 <button
                   type="submit"
-                  className='text-center bg-[#B8E001] w-full p-2 border rounded-2xl text-black mb-3'
+                  className='text-center bg-[#B8E001] w-full p-2 border font-syne rounded-2xl text-black mb-3'
                 >
                   Create Account
                 </button>
 
-                <p className='text-center'>
+                <p className='text-center font-syne'>
                   Already have an account?
 
                   <span
