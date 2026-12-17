@@ -1,7 +1,7 @@
 
 import React, { useContext } from 'react'
 import Navbar from '../Components/Navbar'
-import Products from '../Components/products'
+import Products from '../Components/Products'
 import { Mystore } from '../Context/Authstore'
 
 const Shoppage = () => {
